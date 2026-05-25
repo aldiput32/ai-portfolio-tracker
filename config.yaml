@@ -1,0 +1,19 @@
+# Configuration file
+
+mimo_api_key: ${MIMO_API_KEY}
+
+# Agent settings
+agents:
+  timeout: 60
+  max_retries: 3
+  parallel: true
+
+# Output settings
+output:
+  format: text
+  verbose: false
+
+# Logging
+logging:
+  level: INFO
+  file: logs/app.log
